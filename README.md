@@ -121,6 +121,6 @@ Tablet { ram: 4, hdd: 128, network: '4G', name: "Bab's iPad" }
 
 | Portion | Screenshot | Description |
 |---|---|---|
-| **Terminal Output** | ![Terminal Output](screenshots/01_terminal_node_factory_run.png) | Node execution output matching lecture slide 7 |
-| **Constructors Code** | ![Constructors](screenshots/02_vscode_constructors_laptop_tablet.png) | VS Code implementation of `laptop.js` and `tablet.js` |
-| **Factory Pattern Code** | ![Factory and Index](screenshots/03_vscode_factory_and_index.png) | VS Code implementation of `gadgetFactory.js` and `index.js` |
+| **Terminal Output** | ![Terminal Output](terminal_output_clean.png) | Node execution output matching lecture slide 7 |
+| **Constructors Code** | ![Constructors](02_vscode_constructors_laptop_tablet.png) | VS Code implementation of `laptop.js` and `tablet.js` |
+| **Factory Pattern Code** | ![Factory and Index](03_vscode_factory_and_index.png) | VS Code implementation of `gadgetFactory.js` and `index.js` |
